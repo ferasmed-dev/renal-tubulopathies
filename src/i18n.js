@@ -170,7 +170,7 @@ const es = {
     ['Magnesio', '1,7–2,4 mg/dL'], ['ATR I / II / IV', 'pH urinario > 5,5 / < 5,5 / < 5,5 · K⁺ bajo / bajo / alto'],
     ['Renina y aldosterona', 'Bartter, Gitelman, PHA I ↑ · Gordon, Liddle ↓']],
   schem: { aria: 'Mapa de la nefrona con los transportadores de cada segmento; el transportador que falla aparece tachado o marcado', glomerulo: 'Glomérulo',
-    tcp: 'Túbulo proximal', asa: 'Asa de Henle', tcd: 'Túbulo distal', colector: 'Colector', orina: 'Orina', calculos: 'Cálculos',
+    tcp: 'Túbulo proximal', asa: 'Asa de Henle', tcd: 'Túbulo distal', colector: 'Colector', orina: 'Orina', calculos: 'Cálculos', luz: 'Luz tubular', sangre: 'Sangre', paracelular: 'paracelular',
     tr: { sglt2: 'SGLT2', nhe3: 'NHE3 · AC', nbce1: 'NBCe1', napi: 'NaPi-IIa', rbat: 'rBAT (cistina)', urat1: 'URAT1', ca: 'Ca²⁺', ctns: 'CTNS (lisosoma)',
       nkcc2: 'NKCC2', romk: 'ROMK', clckb: 'ClC-Kb', ncc: 'NCC', trpm6: 'TRPM6 (Mg²⁺)', enac: 'ENaC', mr: 'MR (aldosterona)', hatpasa: 'H⁺-ATPasa', v2: 'V2 · AQP2' } },
 };
@@ -311,7 +311,7 @@ const en = {
     ['Magnesium', '1.7–2.4 mg/dL'], ['RTA I / II / IV', 'urine pH > 5.5 / < 5.5 / < 5.5 · K⁺ low / low / high'],
     ['Renin and aldosterone', 'Bartter, Gitelman, PHA I ↑ · Gordon, Liddle ↓']],
   schem: { aria: 'Map of the nephron with each segment\'s transporters; the failing transporter is crossed out or flagged', glomerulo: 'Glomerulus',
-    tcp: 'Proximal tubule', asa: 'Loop of Henle', tcd: 'Distal tubule', colector: 'Collecting duct', orina: 'Urine', calculos: 'Stones',
+    tcp: 'Proximal tubule', asa: 'Loop of Henle', tcd: 'Distal tubule', colector: 'Collecting duct', orina: 'Urine', calculos: 'Stones', luz: 'Tubular lumen', sangre: 'Blood', paracelular: 'paracellular',
     tr: { sglt2: 'SGLT2', nhe3: 'NHE3 · CA', nbce1: 'NBCe1', napi: 'NaPi-IIa', rbat: 'rBAT (cystine)', urat1: 'URAT1', ca: 'Ca²⁺', ctns: 'CTNS (lysosome)',
       nkcc2: 'NKCC2', romk: 'ROMK', clckb: 'ClC-Kb', ncc: 'NCC', trpm6: 'TRPM6 (Mg²⁺)', enac: 'ENaC', mr: 'MR (aldosterone)', hatpasa: 'H⁺-ATPase', v2: 'V2 · AQP2' } },
 };
